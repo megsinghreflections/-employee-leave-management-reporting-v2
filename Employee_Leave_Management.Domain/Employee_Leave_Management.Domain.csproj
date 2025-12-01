@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>default</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Employee_Leave_Management.Shared">
+      <HintPath>..\Employee_Leave_Management.Shared\bin\Debug\net9.0\Employee_Leave_Management.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="Employee_Leave_Management_Shared.Abstractions">
+      <HintPath>..\Employee_Leave_Management_Shared.Abstractions\bin\Debug\net9.0\Employee_Leave_Management_Shared.Abstractions.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
